@@ -84,6 +84,11 @@ sus puntajes (mediana 0,33) y se mantiene en 63,3 % al excluir el activo de
 menor puntaje (`diag_mape_denominador.csv`). La reducción de la caída máxima
 del Guardián frente a cada comparador está en `reduccion_riesgo_maximo.csv`.
 
+## Complementos de la revisión de la tesis (diciembre de 2026)
+
+- `scripts/robustez_protocolos.py` → `results/robustez/`: ejecuta el motor en seis variantes que acercan su protocolo al del Capítulo 5 (datos, ventana 252/21, costo proporcional a la rotación, cuarto criterio y pruebas A y B de repo_OWA). Sustenta la Tabla 7.1 y la sección 7.1 de la tesis. Requiere `motor-owa-v2` y `repo_OWA` clonados junto a este repositorio.
+- `scripts/r2_particiones.py` → `results/r2_particiones.csv`: coeficiente de determinación (R²) entre los puntajes medios de verificación y de validación, sobre los mismos pares que el RMSE de la Tabla 7.3 (sección 7.3).
+
 ## Uso
 
 ```bash
