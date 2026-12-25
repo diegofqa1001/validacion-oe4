@@ -8,9 +8,9 @@
       "orcid": "0009-0008-2422-5374"
     }
   ],
-  "description": "Price snapshots with SHA-256 checksums, evaluation scripts and results of the internal validation of the adaptive portfolio recommendation engine (owa-recommender): window-level suitability in three layers (target, attained ex ante, realised), Stage 2 range diagnostics, stress robustness, ranking quality and comparison with benchmarks in the United States and Colombia. Doctoral thesis of Diego Quintero-Avellaneda, Universidad Nacional de Colombia, Manizales Campus.",
+  "description": "Price snapshots with SHA-256 checksums, evaluation scripts and results of the internal validation of the adaptive portfolio recommendation engine (owa-recommender): window-level suitability in three layers (target, attained ex ante, realised), Stage 2 range diagnostics, stress robustness, ranking quality and comparison with benchmarks in the United States and Colombia. Doctoral thesis of Diego Quintero-Avellaneda, Universidad Nacional de Colombia, Manizales Campus. Version 1.1.0 adds the robustness analysis against the Chapter 5 protocol and the R² between partitions reported in the thesis.",
   "license": "MIT",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "keywords": [
     "portfolio recommendation",
     "OWA operators",
